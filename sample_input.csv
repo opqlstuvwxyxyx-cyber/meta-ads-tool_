@@ -1,0 +1,4 @@
+ad_account_id,campaign_name,campaign_objective,adset_name,daily_budget_jpy,start_time,age_min,age_max,gender,country,page_id,ad_name,creative_path,primary_text,headline,link_url
+act_REPLACE_ME,テストキャンペーン_2026春,OUTCOME_TRAFFIC,テスト広告セット_20-40代_全性別,1000,2026-05-10T09:00:00+09:00,20,40,all,JP,REPLACE_ME,テスト広告_クリエイティブA,creatives/sample.jpg,これはテスト広告の本文です。新商品のお知らせ。,期間限定オファー,https://example.com
+act_REPLACE_ME,テストキャンペーン_2026春,OUTCOME_SALES,テスト広告セット_30-50代_女性,2000,2026-05-10T09:00:00+09:00,30,50,female,JP,REPLACE_ME,テスト広告_クリエイティブB,creatives/sample.jpg,夏の新商品キャンペーン。今すぐチェック！,今だけ30%OFF,https://example.com/sale
+act_REPLACE_ME,テストキャンペーン_2026夏,OUTCOME_AWARENESS,テスト広告セット_18-65代_男性,500,2026-06-01T09:00:00+09:00,18,65,male,JP,REPLACE_ME,テスト広告_クリエイティブC,creatives/sample.mp4,ブランド認知度向上キャンペーン。新しい体験を。,新ブランド登場,https://example.com/brand
